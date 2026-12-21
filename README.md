@@ -44,3 +44,11 @@ Windows PowerShell with a local KSP installation / 使用本机 KSP 程序集编
 | File / 文件 | SHA-256 |
 | --- | --- |
 | [LunarEarthshine-0.1.0.zip](https://github.com/starmatch666-droid/LunarEarthshine/releases/download/v0.1.0/LunarEarthshine-0.1.0.zip) | `CDC7D104C9230A6BB8825074B33AAF9E427E624959B17C7D8829332E09816FC3` |
+
+## License / 许可
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
+
+Only original code, configuration and documentation by starmatch666-droid are covered. Third-party material, including upstream text, assets and dependencies, remains subject to its original terms.
+
+仅适用于本项目作者的原创代码、配置和文档。第三方内容沿用原许可。
